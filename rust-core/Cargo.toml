@@ -1,0 +1,21 @@
+[package]
+name = "db_core"
+version = "0.2.0"
+edition = "2021"
+
+[lib]
+name = "db_core"
+crate-type = ["cdylib"]  # Android JNI shared library
+
+# Only dependencies actually used by the real core are kept. The previous
+# manifest listed a misspelled crate ("symphononia") and many unused libraries.
+[dependencies]
+rusqlite = { version = "0.31", features = ["bundled", "fts5"] }
+zstd = "0.13"
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+jni = { version = "0.21", features = ["invocation"] }
+strsim = "0.11"          # real Jaro-Winkler fuzzy matching
+ring = "0.17"            # real AEAD for caller-keyed QR payloads
+anyhow = "1.0"
+log = "0.4"

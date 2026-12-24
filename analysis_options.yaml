@@ -1,0 +1,23 @@
+include: package:flutter_lints/flutter.yaml
+
+analyzer:
+  language:
+    strict-casts: true
+  errors:
+    missing_required_param: error
+    missing_return: error
+    todo: ignore
+    # The conversion is verified by `flutter test` / `flutter analyze` once a
+    # toolchain is available; these are advisory until then.
+    unused_import: warning
+    unused_local_variable: warning
+    prefer_const_constructors: ignore
+    avoid_print: ignore
+    use_key_in_widget_constructors: ignore
+
+linter:
+  rules:
+    prefer_single_quotes: true
+    always_declare_return_types: true
+    avoid_empty_else: true
+    curly_braces_in_flow_control_structures: true

@@ -1,0 +1,72 @@
+name: fbi_intel
+description: "FBI — Field-Based Intelligence App (Flutter conversion of the Kotlin/Compose client)."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Native engine bridge (libdb_core.so)
+  ffi: ^2.1.3
+
+  # Opt-in online enrichment (never replaces the offline engine)
+  http: ^1.2.2
+
+  # Local persistence + paths
+  path: ^1.9.1
+  path_provider: ^2.1.5
+  sqflite: ^2.4.1
+  shared_preferences: ^2.3.5
+
+  # Camera capture + on-device OCR (scan a document into a record)
+  flutter_ocr_native: ^0.3.8
+  image_picker: ^1.2.3
+  camera: ^0.12.0+2
+
+  # On-device ML (no cloud calls)
+  google_mlkit_face_detection: ^0.14.0
+  mobile_scanner: ^7.5.0
+  speech_to_text: ^7.4.0
+
+  # File picking, CSV import and PDF export
+  file_picker: ^13.6.0
+  csv: ^6.0.0
+  pdf: ^3.12.0
+  printing: ^5.14.3
+  image: ^4.13.1
+
+  # AES-256-CBC + HMAC-SHA256 for encrypted local drafts
+  encrypt: ^5.0.3
+
+  # Rendering
+  flutter_svg: ^2.0.17
+  qr_flutter: ^4.1.0
+  intl: ^0.20.2
+
+  # Security
+  local_auth: ^2.3.0
+  crypto: ^3.0.3
+  flutter_secure_storage: ^9.2.2
+
+  cupertino_icons: ^1.0.8
+
+  # Lottie animation for splash screen
+  lottie: ^3.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  test: ^1.28.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/svg/
+    - assets/logo.png
+    - assets/lottie/investigator.json
+    - assets/icons/
